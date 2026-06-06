@@ -1,0 +1,6 @@
+@GroceryBot.Api_HostAddress = http://localhost:5045
+
+GET {{GroceryBot.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
